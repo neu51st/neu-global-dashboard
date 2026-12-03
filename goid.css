@@ -476,3 +476,157 @@ tbody tr:hover td{background:#f8fafc}
  .auth-login .login-goid-mark{margin-bottom:18px}
 }
 @media(prefers-reduced-motion:reduce){.auth-login .auth-opportunity-cycle>span{animation:none!important}.auth-login .auth-opportunity-cycle>span:first-child{opacity:1}}
+
+
+/* ==========================================
+   GOID LOGIN — SECOND REFINEMENT
+   ========================================== */
+
+/* Official logo: optical centering */
+.auth-login .login-goid-mark {
+    display: grid;
+    justify-items: center;
+    margin: 0 0 24px;
+}
+
+.auth-login .login-goid-logo {
+    position: relative;
+    width: min(100%, 325px);
+    aspect-ratio: 1000 / 370;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.auth-login .login-goid-logo img {
+    position: absolute;
+    width: 104.2%;
+    max-width: none;
+    height: auto;
+    left: 0;
+    top: -48.65%;
+    display: block;
+}
+
+/* Refined login card */
+.auth-login .auth-card {
+    background: #fff;
+    border-radius: 18px;
+    border: 1px solid #dce4ed;
+    box-shadow: 0 16px 48px rgba(20, 44, 73, .07);
+}
+
+/* Stronger left-side composition */
+.auth-login .auth-intro {
+    align-self: center;
+    padding-top: 0;
+}
+
+.auth-login .auth-intro h1 {
+    font-size: clamp(34px, 3.7vw, 54px);
+    font-weight: 730;
+    line-height: 1.12;
+    letter-spacing: -.045em;
+    margin: 20px 0 16px;
+}
+
+.auth-login .auth-intro p {
+    font-size: 15px;
+    line-height: 1.75;
+    color: #29435b;
+    max-width: 510px;
+}
+
+/* Balanced campus background */
+.auth-login:before {
+    opacity: .39;
+    filter: blur(2.5px) saturate(.82);
+    animation: none;
+}
+
+/* Opportunity showcase */
+.auth-login .auth-motion {
+    margin-top: 30px;
+    max-width: 480px;
+}
+
+.auth-login .auth-opportunity-showcase {
+    border-left: 2px solid #b59b58;
+    padding: 4px 0 4px 16px;
+}
+
+.auth-login .auth-showcase-caption {
+    font-size: 11px;
+    letter-spacing: .14em;
+}
+
+.auth-login .auth-opportunity-cycle > span {
+    font-size: clamp(19px, 1.8vw, 25px);
+    font-weight: 650;
+}
+
+/* Restore the globe as a subtle static illustration */
+.auth-login .auth-global-connections {
+    display: block;
+    width: min(100%, 355px);
+    height: auto;
+    margin: 22px 0 0;
+    opacity: .65;
+}
+
+.auth-login .auth-connection-paths {
+    animation: none;
+}
+
+.auth-login .auth-connection-pulse {
+    display: none;
+}
+
+/* Compact desktop screens */
+@media (min-width: 761px) and (max-height: 780px) {
+    .auth-login .login-goid-logo {
+        width: min(100%, 285px);
+    }
+
+    .auth-login .auth-global-connections {
+        width: min(100%, 300px);
+        margin-top: 16px;
+    }
+
+    .auth-login .auth-motion {
+        margin-top: 20px;
+    }
+}
+
+/* Mobile responsiveness */
+@media (max-width: 760px) {
+    .auth-login .login-goid-logo {
+        width: min(100%, 280px);
+    }
+
+    .auth-login .auth-intro h1 {
+        font-size: clamp(28px, 7vw, 34px);
+    }
+
+    .auth-login .auth-intro p {
+        font-size: 13px;
+        margin-inline: auto;
+    }
+
+    .auth-login .auth-motion {
+        margin: 20px auto 0;
+    }
+
+    .auth-login .auth-opportunity-showcase {
+        border-left: none;
+        padding-left: 0;
+        text-align: center;
+    }
+
+    .auth-login .auth-global-connections {
+        display: none;
+    }
+
+    .auth-login .login-goid-mark {
+        margin-bottom: 18px;
+    }
+}
