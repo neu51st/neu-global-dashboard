@@ -435,3 +435,44 @@ tbody tr:hover td{background:#f8fafc}
  .setup-header small{font-size:10px}
 }
 @media(prefers-reduced-motion:reduce){.layout :is(.btn,.nav,.op-card a,.related-item,.choice,.metric,summary,.notice){transition:none!important}}
+
+/* GOID login — restrained institutional branding, 2026-12-04.
+   Scope all changes to the sign-in view; do not affect other auth flows. */
+.auth-login:before{opacity:.36;animation:none;filter:blur(3px) saturate(.76) contrast(.96)}
+.auth-login:after{background:linear-gradient(90deg,#f3f7fa38 0%,#f3f7fa36 48%,#f3f7fac9 85%,#f3f7faf2 100%),linear-gradient(180deg,#f3f7faf2 0%,#f3f7fad9 24%,#f3f7fa36 76%,#f3f7fa91 100%)}
+.auth-login .auth-intro{align-self:center;padding-top:0}
+.auth-login .auth-intro h1{font-size:clamp(32px,3.3vw,47px);line-height:1.14;letter-spacing:-.04em;margin:16px 0 14px}
+.auth-login .auth-motion{margin-top:30px}
+.auth-login .auth-global-connections{display:none}
+.auth-login .auth-opportunity-cycle>span{animation-duration:16s}
+.auth-login .auth-opportunity-cycle>span:nth-child(2){animation-delay:4s}
+.auth-login .auth-opportunity-cycle>span:nth-child(3){animation-delay:8s}
+.auth-login .auth-opportunity-cycle>span:nth-child(4){animation-delay:12s}
+.auth-login .auth-card{background:#fff;border-color:#dce4ed;box-shadow:0 12px 34px #142c490d;border-radius:16px}
+.auth-login .login-goid-mark{margin:0 0 22px;gap:0}
+.auth-login .login-goid-fallback{display:grid;justify-items:center;gap:5px}
+.auth-login .login-goid-mark [hidden]{display:none!important}
+/* Original 1042 × 732 artwork; viewport clips surrounding blank margin only.
+   No image recoloring, redrawing, stretching or element removal. */
+.auth-login .login-goid-logo{position:relative;width:min(100%,310px);aspect-ratio:894/367;overflow:hidden}
+.auth-login .login-goid-logo img{position:absolute;width:116.5548%;max-width:none;height:auto;left:-10.7383%;top:-48.5014%;display:block}
+.auth-login #login-form .btn.primary{transition:background-color .16s ease,box-shadow .16s ease}
+.auth-login #login-form .btn.primary:not(:disabled):hover{background:#204461;filter:none;box-shadow:0 4px 12px #142c491c}
+.auth-login #login-form input:focus-visible{outline:2px solid #608ab0;outline-offset:2px}
+@media(min-width:761px) and (max-height:780px){
+ .auth-login .login-goid-logo{width:min(100%,275px)}
+ .auth-login .login-goid-mark{margin-bottom:16px}
+ .auth-login .auth-motion{margin-top:24px}
+}
+@media(max-width:760px){
+ .auth-login:before{opacity:.28;animation:none}
+ .auth-login:after{background:linear-gradient(180deg,#f3f7faed 0%,#f3f7faba 40%,#f3f7faf2 78%,#f3f7fa 100%)}
+ .auth-login .auth-intro{padding:0 0 8px;margin-bottom:16px}
+ .auth-login .auth-intro h1{font-size:clamp(26px,6.6vw,33px);margin:10px 0}
+ .auth-login .auth-motion{margin:16px auto 0}
+ .auth-login .auth-opportunity-showcase{border-left:0;padding:0;text-align:center}
+ .auth-login .auth-opportunity-cycle{min-height:32px}
+ .auth-login .login-goid-logo{width:min(100%,280px)}
+ .auth-login .login-goid-mark{margin-bottom:18px}
+}
+@media(prefers-reduced-motion:reduce){.auth-login .auth-opportunity-cycle>span{animation:none!important}.auth-login .auth-opportunity-cycle>span:first-child{opacity:1}}
