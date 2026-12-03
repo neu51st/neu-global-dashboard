@@ -657,3 +657,6 @@ tbody tr:hover td{background:#f8fafc}
         display: none;
     }
 }
+
+/* Hide the scanned image's left-edge line; preserve all logo artwork and alignment. */
+.auth-login .login-goid-logo img{clip-path:inset(0 0 0 3%)}
